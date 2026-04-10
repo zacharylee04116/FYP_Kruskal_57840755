@@ -1,0 +1,13 @@
+AIRLINE DEMO OUTPUT
+==================================================
+Airports loaded: 7698
+Routes used: 500
+
+Graph built: 7698 vertices, 500 edges
+MST weight: 286691.31
+MST edges: 320
+Min degree: 0
+Max degree: 54
+Avg degree: 0.130
+Density: 0.000017
+Edge reduction: 36.0%
